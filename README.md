@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td width="65%" valign="middle">
-      <img src="github-metrics.svg" alt="GitHub Metrics" width="100%" />
+      <img src="github-metrics.svg" alt="GitHub Metrics" width="560" />
     </td>
     <td align="center" valign="middle">
       <a href="https://linkedin.com/in/kenny-pham-a49723245" target="_blank">
